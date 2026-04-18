@@ -1,0 +1,13 @@
+streamlit
+opencv-python
+numpy
+tensorflow
+moviepy
+librosa
+soundfile
+fpdf
+requests
+pyttsx3
+gtts
+twilio
+pandas
